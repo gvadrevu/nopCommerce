@@ -1,0 +1,4 @@
+/* Basic RTL support for the Cosmetics theme */
+body {
+    direction: rtl;
+}

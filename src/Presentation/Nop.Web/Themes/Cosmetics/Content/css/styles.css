@@ -1,0 +1,187 @@
+/*
+Cosmetics Theme for nopCommerce - Refined
+*/
+
+/*********** CSS RESET **********/
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+
+*, *:before, *:after {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fdf2f2; /* Soft pink background */
+    font-family: 'Helvetica Neue', sans-serif;
+    color: #333; /* Dark grey text for readability */
+    line-height: 1.6;
+}
+
+/*********** GLOBAL STYLES **********/
+.master-wrapper-content {
+    width: 90%;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: #333;
+    font-weight: 300;
+}
+
+a {
+    color: #d4af37; /* Gold links */
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.button-1, .button-2 {
+    background-color: #d4af37; /* Gold buttons */
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: background-color 0.3s;
+}
+
+.button-1:hover, .button-2:hover {
+    background-color: #c09b30; /* Darker gold on hover */
+}
+
+/*********** HEADER ***********/
+.header {
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.header-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-logo {
+    text-align: center;
+    flex-grow: 1;
+}
+
+.header-logo img {
+    max-height: 60px;
+}
+
+.header-search, .header-cart {
+    flex-basis: 25%;
+}
+
+.header-cart {
+    text-align: right;
+}
+
+/*********** NAVIGATION ***********/
+.header-menu {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.top-menu > li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+.top-menu > li > a {
+    color: #333;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/*********** FOOTER ***********/
+.footer {
+    background-color: #333;
+    color: #fff;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.footer-upper {
+    display: flex;
+    justify-content: space-around;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #555;
+}
+
+.footer-block ul {
+    list-style: none;
+}
+
+.footer-block li {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+.footer a {
+    color: #d4af37;
+}
+
+/*********** PRODUCT STYLES ***********/
+.product-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.product-item {
+    background-color: #fff;
+    border: 1px solid #eee;
+    padding: 15px;
+    text-align: center;
+    transition: box-shadow 0.3s;
+    width: calc(33.333% - 20px);
+}
+
+.product-item:hover {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.product-item .picture img {
+    max-width: 100%;
+}
+
+.product-title a {
+    color: #333;
+    font-size: 1.1em;
+}
+
+.prices {
+    color: #d4af37;
+    font-size: 1.2em;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+/*********** FORMS ***********/
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea,
+select {
+    border: 1px solid #ddd;
+    padding: 10px;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+input[type="submit"],
+.button-1,
+.button-2 {
+    width: auto;
+    padding: 10px 20px;
+}
